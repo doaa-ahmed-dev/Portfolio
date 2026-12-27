@@ -456,7 +456,7 @@ const projectsData = [
         image: 'imgs/furni.png',
         tags: ['Bootstrap', 'UI/UX', 'Design'],
         category: 'bootstrap',
-        link: 'https://doaa-ahmed-dev.github.io/furni-/',
+        link: 'https://doaa-ahmed-dev.github.io/furni/',
         github: '#'
     },
     {
