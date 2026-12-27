@@ -447,7 +447,7 @@ const projectsData = [
         image: 'imgs/FoodLover.png',
         tags: ['HTML', 'CSS', 'Responsive'],
         category: 'js',
-        link: 'https://daaaahmed24031-debug.github.io/food-lover/',
+        link: 'https://doaa-ahmed-dev.github.io/food-lover/',
         github: '#'
     },
     {
@@ -456,7 +456,7 @@ const projectsData = [
         image: 'imgs/furni.png',
         tags: ['Bootstrap', 'UI/UX', 'Design'],
         category: 'bootstrap',
-        link: 'https://daaaahmed24031-debug.github.io/furni-/',
+        link: 'https://doaa-ahmed-dev.github.io/furni-/',
         github: '#'
     },
     {
@@ -465,7 +465,7 @@ const projectsData = [
         image: 'imgs/Axxpy.png',
         tags: ['JavaScript', 'CSS', 'Dashboard'],
         category: 'Tailwind',
-        link: 'https://daaaahmed24031-debug.github.io/Appexy/',
+        link: 'https://doaa-ahmed-dev.github.io/Appexy/',
         github: '#'
     },
     {
@@ -474,7 +474,7 @@ const projectsData = [
         image: 'imgs/islamic.png',
         tags: ['HTML', 'JavaScript', 'API'],
         category: 'html',
-        link: 'https://daaaahmed24031-debug.github.io/Islamic-Portal/',
+        link: 'https://doaa-ahmed-dev.github.io/Islamic-Portal/',
         github: '#'
     },
     {
@@ -483,7 +483,7 @@ const projectsData = [
         image: 'imgs/RetailHub.png',
         tags: ['Bootstrap', 'CSS Grid', 'JavaScript'],
         category: 'tailwind',
-        link: 'https://daaaahmed24031-debug.github.io/RetailHub-Store/',
+        link: 'https://doaa-ahmed-dev.github.io/RetailHub-Store/',
         github: '#'
     },
     {
@@ -492,7 +492,7 @@ const projectsData = [
         image: 'imgs/Dental Clinic Website.png',
         tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
         category: 'js',
-        link: ' https://daaaahmed24031-debug.github.io/Dental-Clinic/',
+        link: ' https://doaa-ahmed-dev.github.io/Dental-Clinic/',
         github: '#'
     },
     {
@@ -501,7 +501,7 @@ const projectsData = [
         image: 'imgs/gem.png',
         tags: ['HTML', 'CSS', 'Marketing'],
         category: 'html',
-        link: ' https://daaaahmed24031-debug.github.io/fitnessGem/',
+        link: ' https://doaa-ahmed-dev.github.io/fitnessGem/',
         github: '#' 
     },
     {
@@ -510,7 +510,7 @@ const projectsData = [
         image: 'imgs/firstpro.png',
         tags: ['Modern UI', 'CSS', 'Animation'],
         category: 'html',
-        link: 'https://daaaahmed24031-debug.github.io/Dev-Personal-Identity/',
+        link: 'https://doaa-ahmed-dev.github.io/Dev-Personal-Identity/',
         github: '#'
     }
 ];
